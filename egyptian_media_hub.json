@@ -1,0 +1,77 @@
+{
+  "title": "Egyptian Media Hub",
+  "theme": "dark",
+  "layout": "grid",
+  "menu": [
+    {
+      "title": "Yango Play",
+      "type": "link",
+      "url": "https://play.yango.com/",
+      "icon": "icons/yangoplay.svg",
+      "description": "Yango Play - Egyptian content and streaming"
+    },
+    {
+      "title": "Watch iT!",
+      "type": "link",
+      "url": "https://watchit.com/",
+      "icon": "icons/watchit.svg",
+      "description": "Watch iT! - Egyptian movies and series"
+    },
+    {
+      "title": "ON TV",
+      "type": "link",
+      "url": "https://ontvchannel.com/",
+      "icon": "icons/on_tv.svg",
+      "description": "ON TV - Live channel"
+    },
+    {
+      "title": "CBC Egypt",
+      "type": "link",
+      "url": "https://www.cbc.eg/",
+      "icon": "icons/cbc.svg",
+      "description": "CBC - Egyptian network"
+    },
+    {
+      "title": "DMC TV",
+      "type": "link",
+      "url": "https://dmcshow.com/",
+      "icon": "icons/dmc.svg",
+      "description": "DMC - Live shows and news"
+    },
+    {
+      "title": "Al Nahar TV",
+      "type": "link",
+      "url": "https://www.alnahar.tv/",
+      "icon": "icons/alnahar.svg",
+      "description": "Al Nahar - Egyptian channel"
+    },
+    {
+      "title": "Sada El Balad",
+      "type": "link",
+      "url": "https://www.elbalad.news/",
+      "icon": "icons/sada_el_balad.svg",
+      "description": "Sada El Balad - News and programs"
+    },
+    {
+      "title": "YouTube Egypt (Search)",
+      "type": "link",
+      "url": "https://www.youtube.com/?gl=EG",
+      "icon": "icons/youtube_egypt.svg",
+      "description": "YouTube Egypt - Egyptian channels hub"
+    },
+    {
+      "title": "Al Ahram Online",
+      "type": "link",
+      "url": "https://english.ahram.org.eg/",
+      "icon": "icons/al_ahram.svg",
+      "description": "Al Ahram - News"
+    },
+    {
+      "title": "Nogoum FM",
+      "type": "link",
+      "url": "https://www.nogoumfm.net/",
+      "icon": "icons/nogoum_fm.svg",
+      "description": "Nogoum FM - Radio station"
+    }
+  ]
+}
